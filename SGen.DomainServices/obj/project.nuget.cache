@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Z38//H+24Rg=",
+  "dgSpecHash": "CFVxf/H8pS8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\SGen.DomainServices.csproj",
+  "projectFilePath": "C:\\Users\\krish\\OneDrive\\Desktop\\Git\\SGenBookAPI\\SGen.DomainServices\\SGen.DomainServices.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krish\\.nuget\\packages\\automapper\\15.0.1\\automapper.15.0.1.nupkg.sha512",
     "C:\\Users\\krish\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",

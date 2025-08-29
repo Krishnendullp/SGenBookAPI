@@ -4267,11 +4267,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\SGen.Web.Api.csproj",
+      "projectUniqueName": "C:\\Users\\krish\\OneDrive\\Desktop\\Git\\SGenBookAPI\\SGen.Web.Api\\SGen.Web.Api.csproj",
       "projectName": "SGen.Web.Api",
-      "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\SGen.Web.Api.csproj",
+      "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\Git\\SGenBookAPI\\SGen.Web.Api\\SGen.Web.Api.csproj",
       "packagesPath": "C:\\Users\\krish\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\obj\\",
+      "outputPath": "C:\\Users\\krish\\OneDrive\\Desktop\\Git\\SGenBookAPI\\SGen.Web.Api\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4293,8 +4293,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Infrastructure\\SGen.Web.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Infrastructure\\SGen.Web.Infrastructure.csproj"
+            "C:\\Users\\krish\\OneDrive\\Desktop\\Git\\SGenBookAPI\\SGen.Web.Infrastructure\\SGen.Web.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\Git\\SGenBookAPI\\SGen.Web.Infrastructure\\SGen.Web.Infrastructure.csproj"
             }
           }
         }
