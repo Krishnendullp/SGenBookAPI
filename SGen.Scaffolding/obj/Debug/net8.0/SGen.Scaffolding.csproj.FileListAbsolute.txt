@@ -1,0 +1,14 @@
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\bin\Debug\net8.0\SGen.Scaffolding.deps.json
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\bin\Debug\net8.0\SGen.Scaffolding.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\bin\Debug\net8.0\SGen.Scaffolding.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.AssemblyInfoInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.AssemblyInfo.cs
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.csproj.CoreCompileInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\refint\SGen.Scaffolding.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\ref\SGen.Scaffolding.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\bin\Debug\net8.0\SGen.Scaffolding.runtimeconfig.json
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.csproj.AssemblyReference.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Scaffolding\obj\Debug\net8.0\SGen.Scaffolding.genruntimeconfig.cache

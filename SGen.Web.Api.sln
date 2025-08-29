@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGen.Web.Api", "SGen.Web.Api\SGen.Web.Api.csproj", "{FE460606-AC39-458D-8023-64D91A9AFA30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGen.Web.Infrastructure", "SGen.Web.Infrastructure\SGen.Web.Infrastructure.csproj", "{D751619D-88BA-4BA1-B6AF-46D8CF49A53A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGen.DomainServices", "SGen.DomainServices\SGen.DomainServices.csproj", "{151502F7-18E5-4F49-B843-DF08DFAEBB36}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGen.DataAccess", "SGen.DataAccess\SGen.DataAccess.csproj", "{6ACD3359-CE8E-488E-A382-4506419A537A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGen.Models", "SGen.Models\SGen.Models.csproj", "{3C0E2A1F-4046-410A-BDA1-5F4F41FC46DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGen.Scaffolding", "SGen.Scaffolding\SGen.Scaffolding.csproj", "{5E52B90F-DB7F-4AEC-98E6-E374C8556B7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE460606-AC39-458D-8023-64D91A9AFA30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE460606-AC39-458D-8023-64D91A9AFA30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE460606-AC39-458D-8023-64D91A9AFA30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE460606-AC39-458D-8023-64D91A9AFA30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D751619D-88BA-4BA1-B6AF-46D8CF49A53A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D751619D-88BA-4BA1-B6AF-46D8CF49A53A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D751619D-88BA-4BA1-B6AF-46D8CF49A53A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D751619D-88BA-4BA1-B6AF-46D8CF49A53A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{151502F7-18E5-4F49-B843-DF08DFAEBB36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{151502F7-18E5-4F49-B843-DF08DFAEBB36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{151502F7-18E5-4F49-B843-DF08DFAEBB36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{151502F7-18E5-4F49-B843-DF08DFAEBB36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6ACD3359-CE8E-488E-A382-4506419A537A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ACD3359-CE8E-488E-A382-4506419A537A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ACD3359-CE8E-488E-A382-4506419A537A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ACD3359-CE8E-488E-A382-4506419A537A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C0E2A1F-4046-410A-BDA1-5F4F41FC46DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C0E2A1F-4046-410A-BDA1-5F4F41FC46DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C0E2A1F-4046-410A-BDA1-5F4F41FC46DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C0E2A1F-4046-410A-BDA1-5F4F41FC46DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E52B90F-DB7F-4AEC-98E6-E374C8556B7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E52B90F-DB7F-4AEC-98E6-E374C8556B7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E52B90F-DB7F-4AEC-98E6-E374C8556B7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E52B90F-DB7F-4AEC-98E6-E374C8556B7E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54F4B0BD-720F-4E6B-9A77-087DE86E3AF8}
+	EndGlobalSection
+EndGlobal

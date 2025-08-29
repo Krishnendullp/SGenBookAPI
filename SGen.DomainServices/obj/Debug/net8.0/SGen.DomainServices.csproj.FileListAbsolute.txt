@@ -1,0 +1,17 @@
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\bin\Debug\net8.0\SGen.DomainServices.deps.json
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\bin\Debug\net8.0\SGen.DomainServices.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\bin\Debug\net8.0\SGen.DomainServices.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\bin\Debug\net8.0\SGen.DataAccess.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\bin\Debug\net8.0\SGen.Models.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\bin\Debug\net8.0\SGen.DataAccess.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\bin\Debug\net8.0\SGen.Models.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.DomainServices.csproj.AssemblyReference.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.DomainServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.DomainServices.AssemblyInfoInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.DomainServices.AssemblyInfo.cs
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.DomainServices.csproj.CoreCompileInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.Dom.04D4F009.Up2Date
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.DomainServices.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\refint\SGen.DomainServices.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\SGen.DomainServices.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DomainServices\obj\Debug\net8.0\ref\SGen.DomainServices.dll

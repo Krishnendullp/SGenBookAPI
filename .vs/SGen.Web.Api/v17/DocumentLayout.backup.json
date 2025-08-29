@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.domainservices\\services\\itemmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|solutionrelative:sgen.domainservices\\services\\itemmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.domainservices\\services\\purchaseorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|solutionrelative:sgen.domainservices\\services\\purchaseorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.dataaccess\\repositories\\itemmasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|solutionrelative:sgen.dataaccess\\repositories\\itemmasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.domainservices\\interfaces\\iitemmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|solutionrelative:sgen.domainservices\\interfaces\\iitemmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.domainservices\\interfaces\\ipurchaseorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{151502F7-18E5-4F49-B843-DF08DFAEBB36}|SGen.DomainServices\\SGen.DomainServices.csproj|solutionrelative:sgen.domainservices\\interfaces\\ipurchaseorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.dataaccess\\interfaces\\iitemmasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|solutionrelative:sgen.dataaccess\\interfaces\\iitemmasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.dataaccess\\repositories\\purchaseorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|solutionrelative:sgen.dataaccess\\repositories\\purchaseorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.dataaccess\\interfaces\\ipurchaseorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ACD3359-CE8E-488E-A382-4506419A537A}|SGen.DataAccess\\SGen.DataAccess.csproj|solutionrelative:sgen.dataaccess\\interfaces\\ipurchaseorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE460606-AC39-458D-8023-64D91A9AFA30}|SGen.Web.Api\\SGen.Web.Api.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.web.api\\controllers\\usercontroller\\itemmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE460606-AC39-458D-8023-64D91A9AFA30}|SGen.Web.Api\\SGen.Web.Api.csproj|solutionrelative:sgen.web.api\\controllers\\usercontroller\\itemmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE460606-AC39-458D-8023-64D91A9AFA30}|SGen.Web.Api\\SGen.Web.Api.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.web.api\\controllers\\usercontroller\\projectmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE460606-AC39-458D-8023-64D91A9AFA30}|SGen.Web.Api\\SGen.Web.Api.csproj|solutionrelative:sgen.web.api\\controllers\\usercontroller\\projectmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE460606-AC39-458D-8023-64D91A9AFA30}|SGen.Web.Api\\SGen.Web.Api.csproj|c:\\users\\krish\\onedrive\\desktop\\sgenproject\\sgen.web.api\\sgen.web.api\\controllers\\inventorycontroller\\suppliermastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE460606-AC39-458D-8023-64D91A9AFA30}|SGen.Web.Api\\SGen.Web.Api.csproj|solutionrelative:sgen.web.api\\controllers\\inventorycontroller\\suppliermastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PurchaseOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Services\\PurchaseOrderService.cs",
+              "RelativeDocumentMoniker": "SGen.DomainServices\\Services\\PurchaseOrderService.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Services\\PurchaseOrderService.cs",
+              "RelativeToolTip": "SGen.DomainServices\\Services\\PurchaseOrderService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwC4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:38:45.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPurchaseOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Interfaces\\IPurchaseOrderService.cs",
+              "RelativeDocumentMoniker": "SGen.DomainServices\\Interfaces\\IPurchaseOrderService.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Interfaces\\IPurchaseOrderService.cs",
+              "RelativeToolTip": "SGen.DomainServices\\Interfaces\\IPurchaseOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:38:41.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IItemMasterService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Interfaces\\IItemMasterService.cs",
+              "RelativeDocumentMoniker": "SGen.DomainServices\\Interfaces\\IItemMasterService.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Interfaces\\IItemMasterService.cs",
+              "RelativeToolTip": "SGen.DomainServices\\Interfaces\\IItemMasterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:34:45.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IItemMasterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Interfaces\\IItemMasterRepository.cs",
+              "RelativeDocumentMoniker": "SGen.DataAccess\\Interfaces\\IItemMasterRepository.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Interfaces\\IItemMasterRepository.cs",
+              "RelativeToolTip": "SGen.DataAccess\\Interfaces\\IItemMasterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T03:14:17.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemMasterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Repositories\\ItemMasterRepository.cs",
+              "RelativeDocumentMoniker": "SGen.DataAccess\\Repositories\\ItemMasterRepository.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Repositories\\ItemMasterRepository.cs",
+              "RelativeToolTip": "SGen.DataAccess\\Repositories\\ItemMasterRepository.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAJMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T03:14:38.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemMasterService.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Services\\ItemMasterService.cs",
+              "RelativeDocumentMoniker": "SGen.DomainServices\\Services\\ItemMasterService.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DomainServices\\Services\\ItemMasterService.cs",
+              "RelativeToolTip": "SGen.DomainServices\\Services\\ItemMasterService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwC0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T03:14:08.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PurchaseOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Repositories\\PurchaseOrderRepository.cs",
+              "RelativeDocumentMoniker": "SGen.DataAccess\\Repositories\\PurchaseOrderRepository.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Repositories\\PurchaseOrderRepository.cs",
+              "RelativeToolTip": "SGen.DataAccess\\Repositories\\PurchaseOrderRepository.cs",
+              "ViewState": "AgIAAJkBAAAAAAAAAAAAAJwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:23:03.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPurchaseOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Interfaces\\IPurchaseOrderRepository.cs",
+              "RelativeDocumentMoniker": "SGen.DataAccess\\Interfaces\\IPurchaseOrderRepository.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.DataAccess\\Interfaces\\IPurchaseOrderRepository.cs",
+              "RelativeToolTip": "SGen.DataAccess\\Interfaces\\IPurchaseOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:23:14.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemMasterController.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\Controllers\\UserController\\ItemMasterController.cs",
+              "RelativeDocumentMoniker": "SGen.Web.Api\\Controllers\\UserController\\ItemMasterController.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\Controllers\\UserController\\ItemMasterController.cs",
+              "RelativeToolTip": "SGen.Web.Api\\Controllers\\UserController\\ItemMasterController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T03:11:57.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectMasterController.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\Controllers\\UserController\\ProjectMasterController.cs",
+              "RelativeDocumentMoniker": "SGen.Web.Api\\Controllers\\UserController\\ProjectMasterController.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\Controllers\\UserController\\ProjectMasterController.cs",
+              "RelativeToolTip": "SGen.Web.Api\\Controllers\\UserController\\ProjectMasterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:02:38.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SupplierMasterController.cs",
+              "DocumentMoniker": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\Controllers\\InventoryController\\SupplierMasterController.cs",
+              "RelativeDocumentMoniker": "SGen.Web.Api\\Controllers\\InventoryController\\SupplierMasterController.cs",
+              "ToolTip": "C:\\Users\\krish\\OneDrive\\Desktop\\SGenProject\\SGen.Web.Api\\SGen.Web.Api\\Controllers\\InventoryController\\SupplierMasterController.cs",
+              "RelativeToolTip": "SGen.Web.Api\\Controllers\\InventoryController\\SupplierMasterController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:02:20.613Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\bin\Debug\net8.0\SGen.Models.deps.json
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\bin\Debug\net8.0\SGen.Models.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\bin\Debug\net8.0\SGen.Models.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\SGen.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\SGen.Models.AssemblyInfoInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\SGen.Models.AssemblyInfo.cs
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\SGen.Models.csproj.CoreCompileInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\SGen.Models.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\refint\SGen.Models.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\SGen.Models.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.Models\obj\Debug\net8.0\ref\SGen.Models.dll

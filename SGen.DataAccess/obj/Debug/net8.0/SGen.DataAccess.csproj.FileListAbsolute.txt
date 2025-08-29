@@ -1,0 +1,17 @@
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\bin\Debug\net8.0\SGen.DataAccess.deps.json
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\bin\Debug\net8.0\SGen.DataAccess.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\bin\Debug\net8.0\SGen.DataAccess.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\bin\Debug\net8.0\SGen.Models.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\bin\Debug\net8.0\SGen.Models.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.csproj.AssemblyReference.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.AssemblyInfoInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.AssemblyInfo.cs
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.Dat.99DDD3DD.Up2Date
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\refint\SGen.DataAccess.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.pdb
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\ref\SGen.DataAccess.dll
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\bin\Debug\net8.0\SGen.DataAccess.runtimeconfig.json
+C:\Users\krish\OneDrive\Desktop\SGenProject\SGen.Web.Api\SGen.DataAccess\obj\Debug\net8.0\SGen.DataAccess.genruntimeconfig.cache
